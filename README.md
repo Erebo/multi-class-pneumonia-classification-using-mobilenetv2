@@ -646,9 +646,10 @@ This project is licensed under the **MIT License** — free to use, modify, and 
 
 *Automated pneumonia classification is a clinical decision-support tool — not a replacement for physician judgment.*
 
-<br/>
+<div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/erebo/multi-class-pneumonia-mobilenetv2)
-[![Kaggle](https://www.kaggle.com/code/mahadirahmanjihad/multi-class-pneumonia-using-mobilenetv2)](https://www.kaggle.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Erebo/multi-class-pneumonia-classification-using-mobilenetv2)
+
+[![Kaggle](https://img.shields.io/badge/Kaggle-View%20Notebook-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/code/mahadirahmanjihad/multi-class-pneumonia-using-mobilenetv2)
 
 </div>
