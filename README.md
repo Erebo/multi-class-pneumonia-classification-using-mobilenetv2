@@ -1,12 +1,6 @@
 <div align="center">
 
-# 🫁 PneumoNet
-
-<<<<<<< HEAD
-###  Deep-Learning-Based Multi-Class Pneumonia Classification Using MobileNetV2 and Chest X-Ray Images
-=======
-### Multi-Class Pneumonia Detection from Chest X-Rays using Transfer Learning with MobileNetV2
->>>>>>> 8e4d3d22553bc506c26a64be1fd1de322f915926
+# Multi-Class Pneumonia Detection from Chest X-Rays using Transfer Learning with MobileNetV2
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.x-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
@@ -494,8 +488,8 @@ multi-class-pneumonia-mobilenetv2/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/multi-class-pneumonia-mobilenetv2.git
-cd multi-class-pneumonia-mobilenetv2
+git clone https://github.com/Erebo/multi-class-pneumonia-classification-using-mobilenetv2.git
+cd multi-class-pneumonia-classification-using-mobilenetv2
 ```
 
 ### 2. Create a Virtual Environment (Recommended)
@@ -623,7 +617,7 @@ VALIDATION_SPLIT = 0.2     # 80/20 train-validation split
 Contributions are welcome! Here's how to get involved:
 
 1. **Fork** the repository on GitHub
-2. **Clone** your fork: `git clone https://github.com/your-username/multi-class-pneumonia-mobilenetv2.git`
+2. **Clone** your fork: `git clone https://github.com/Erebo/multi-class-pneumonia-classification-using-mobilenetv2.git`
 3. **Create** a feature branch: `git checkout -b feature/your-improvement`
 4. **Make** your changes and ensure the notebook runs end-to-end
 5. **Commit** with a descriptive message: `git commit -m "feat: add Grad-CAM visualization"`
@@ -650,19 +644,9 @@ This project is licensed under the **MIT License** — free to use, modify, and 
 
 *Automated pneumonia classification is a clinical decision-support tool — not a replacement for physician judgment.*
 
-<<<<<<< HEAD
-<div align="center">
+<br/>
 
 [![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/Erebo/multi-class-pneumonia-classification-using-mobilenetv2)
-
 [![Kaggle](https://img.shields.io/badge/Kaggle-View%20Notebook-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/code/mahadirahmanjihad/multi-class-pneumonia-using-mobilenetv2)
 
 </div>
-=======
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github)](https://github.com/your-username/multi-class-pneumonia-mobilenetv2)
-[![Kaggle](https://img.shields.io/badge/Kaggle-View%20Notebook-20BEFF?style=for-the-badge&logo=kaggle)](https://www.kaggle.com/)
-
-</div>
->>>>>>> 8e4d3d22553bc506c26a64be1fd1de322f915926
